@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Anto Rufus 👋
 
-<!--
-**Anto1720/Anto1720** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Production Engineer | FMCG  
+📊 Six Sigma Practitioner  
+📈 3 Years Experience in Manufacturing Operations
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+- Production Engineer with 3 years of experience in FMCG manufacturing
+- Strong exposure to shop-floor operations and process improvement
+- Focused on efficiency, quality, and continuous improvement
+- Hands-on experience with Lean and Six Sigma practices
+
+---
+
+## Skills
+- Production & Manufacturing Operations  
+- Lean Manufacturing | 5S | Kaizen  
+- Six Sigma  
+- Quality Tools:EyeC quality tool
+- Production Planning & SOPs  
+- MS Excel | Data Analysis  
+
+
+---
+
+## Projects
+- Production Line Efficiency Improvement  
+- Six Sigma Process Optimization Project  
+- Manufacturing Performance Reporting
+
+---
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/anto-rufus  
+- Email: rufusanto110@gmail.com
+
+---
